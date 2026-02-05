@@ -1,0 +1,7 @@
+{
+  "name": " EcoCollect",
+  "description": "A smart city sustainability platform for Chennai residents to recycle electronic waste, earn eco-points, and track their environmental impact.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
